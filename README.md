@@ -1,74 +1,48 @@
-### HELLO, I'm Asif! 👋  
+# MD Asif
 
-🎓 M.Tech Data Engineering @ IIT Jodhpur  
-💼 Data Analyst (Data Engineering) @ Talview  
-🔧 Ex-TSE (Data Platform Support) | Kafka • Spark • Hive • Hudi • GCP  
+**CTO & Co-Founder, [MedConverse AI](https://medconverse.ai)** · Bengaluru, India
 
----
+I love building something from zero to one. It is a different challenge from scaling from one to a hundred. I explore markets, find real-world problems and build technology products that create impact at scale.
 
-## 🚀 About Me  
+## What I'm building
 
-I’m a Data Engineering professional with 2+ years of experience working on scalable data workflows, 
-real-time ingestion systems, and cloud-based analytics platforms.
+**MedConverse AI** is an AI clinical assistant for hospitals and clinics. I am in charge of all things tech.
 
-I specialize in building reliable batch + streaming pipelines using modern Big Data technologies 
-and enjoy solving complex data problems with strong fundamentals in DSA and system troubleshooting.
+- Live and offline consultation capture with speaker-identified transcripts
+- Clinical summaries, ICD-10 suggestions and drug-interaction checks, reviewed and approved by the clinician
+- Support for 30+ Indian languages
+- Embeds into existing hospital management systems through APIs
 
----
+## Experience
 
-## 🏗 What I Work On  
+| Role | Company | Period |
+| --- | --- | --- |
+| CTO & Co-Founder | MedConverse AI | Nov 2026 – present |
+| Data Analyst | Talview | Jul 2025 – Oct 2026 |
+| Lead Product Developer | Stealth AI startup | Apr 2024 – Jun 2025 |
+| Software Engineer | Parablu | Jan 2024 – Mar 2024 |
+| Infrastructure Engineer | Alshaya Group | Aug 2022 – Jan 2024 |
 
-- Real-time data ingestion pipelines using **Kafka + CDC**
-- Distributed processing with **Apache Spark & Hive**
-- Incremental data lake management using **Apache Hudi**
-- Cloud analytics pipelines on **GCP (BigQuery, GCS)**
-- Building AutoML & GenAI platforms at **Darshix AI**
+## Technical depth
 
-🌐 Platform: https://darshix.com  
-⚡ AutoML Demo: https://automl.darshix.com  
+| Area | Stack |
+| --- | --- |
+| AI / ML | Generative AI, LLMs, NLP, MLOps |
+| Data platforms | Kafka, CDC, Spark, Hive, Hadoop, Hudi, Airflow |
+| Cloud and infrastructure | GCP, Docker, Kubernetes, Ansible, RHEL |
+| Languages | Python, Java, SQL |
 
----
+## Education
 
-## 💻 Core Tech Stack (Data Engineering Focus)
+- M.Tech, Data Engineering, IIT Jodhpur
+- Bachelor's degree, Visvesvaraya Technological University
 
-- **Languages:** Python, Java, SQL  
-- **Streaming:** Kafka, CDC  
-- **Big Data:** Spark, Hive, Hadoop, Hudi  
-- **Orchestration:** Airflow  
-- **Cloud:** GCP (BigQuery, Cloud Storage)  
-- **DevOps:** Docker, Kubernetes  
-- **Monitoring:** Splunk, Linux Debugging  
+## Open source
 
----
+[PII Detector](https://github.com/Aasif23/PII-Detector): a transformer-based API that detects 29 categories of personal data.
 
-## 📌 Featured Projects  
+## Connect
 
-### 🔹 Darshix AutoML Platform  
-An end-to-end system that converts user ideas into deployed ML models by automatically discovering datasets, training models, and generating production-ready APIs.
+Open to exchanging ideas, exploring startup opportunities and supporting early-stage founders.
 
-### 🔹 Multimodal Clinical Decision Support System (CDSS)  
-A GenAI-powered healthcare intelligence system that summarizes patient history + diagnostic inputs into actionable clinical briefs.
-
-### 🔹 Real-Time Ticket Analytics Pipeline  
-Kafka → Spark Streaming → Hudi → BigQuery pipelines for scalable support analytics.
-
----
-
-## 🌐 Connect With Me  
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-asif-323626193/)  
-📫 Email: **mdasif231020@gmail.com**
-
----
-
-## 📊 GitHub Stats  
-
-![.](https://github-readme-stats.vercel.app/api?username=Aasif23&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
-
-![.](https://github-readme-streak-stats.herokuapp.com/?user=Aasif23&theme=vue-dark&hide_border=true)
-
-![.](https://github-readme-stats.vercel.app/api/top-langs/?username=Aasif23&theme=vue-dark&show_icons=true&hide_border=true&layout=compact)
-
----
-
-✨ *Open to Data Engineering opportunities (Kafka, Spark, Streaming, Cloud Pipelines).*  
+[LinkedIn](https://www.linkedin.com/in/md-asif-323626193/) · mdasif231020@gmail.com
