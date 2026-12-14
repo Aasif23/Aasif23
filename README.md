@@ -45,4 +45,4 @@ I love building something from zero to one. It is a different challenge from sca
 
 Open to exchanging ideas, exploring startup opportunities and supporting early-stage founders.
 
-[LinkedIn](https://www.linkedin.com/in/md-asif-323626193/) · mdasif231020@gmail.com
+[LinkedIn](https://www.linkedin.com/in/md-asif-323626193/)
